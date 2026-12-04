@@ -24,8 +24,8 @@
   },
   "dependencies": {
     "@bugfender/capacitor": "file:..",
-    "@bugfender/common": "^2.0.0",
-    "@bugfender/sdk": "^4.0.1",
+    "@bugfender/common": "^2.1.0",
+    "@bugfender/sdk": "^4.1.0",
     "@capacitor/android": "^8.4.2",
     "@capacitor/camera": "^8.2.1",
     "@capacitor/core": "^8.4.2",

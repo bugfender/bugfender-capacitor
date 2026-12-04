@@ -8,7 +8,7 @@
  * Build-time version number in YYYYMMDD format for use with setSDKType.
  * This represents the date when the package was built/released.
  */
-export const BUILD_VERSION = 20260725;
+export const BUILD_VERSION = 20261204;
 
 /**
  * Returns the build-time version number.
